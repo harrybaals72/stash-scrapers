@@ -1,0 +1,8 @@
+- id: "CathysCraving"
+  name: "CathysCraving"
+  version: "0.2.0"
+  date: "2026-12-14 21:06:21"
+  path: "CathysCraving/0.2.0-3332b2465d8c.zip"
+  sha256: "3332b2465d8c6493437d2551fecc42b4c02add2c37c2dd7fb1cf336d4fdc169b"
+  metadata:
+    description: "Scene metadata and performers for CathysCraving videos from a local cathyscraving.sqlite3 database, matched by file name."
